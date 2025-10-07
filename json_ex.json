@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "age": 25,
+        "department": "IT",
+        "salary": 55000,
+        "joining_date": "2022-06-15",
+        "skills": ["Python", "Machine Learning"],
+        "address": {
+            "city": "Mumbai",
+            "state": "Maharashtra"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Ishita Verma",
+        "age": 28,
+        "department": "HR",
+        "salary": 48000,
+        "joining_date": "2021-02-10",
+        "skills": ["Communication", "Onboarding"],
+        "address": {
+            "city": "Delhi",
+            "state": "Delhi"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Karan Patel",
+        "age": 24,
+        "department": "Finance",
+        "salary": 60000,
+        "joining_date": "2023-01-25",
+        "skills": ["Accounting", "Budgeting"],
+        "address": {
+            "city": "Ahmedabad",
+            "state": "Gujarat"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Meera Iyer",
+        "age": 26,
+        "department": "IT",
+        "salary": 72000,
+        "joining_date": "2020-08-05",
+        "skills": [ "AWS", "Docker"],
+        "address": {
+            "city": "Pune",
+            "state": "Maharashtra"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Raj Singh",
+        "age": 30,
+        "department": "Marketing",
+        "salary": 50000,
+        "joining_date": "2019-03-20",
+        "skills": ["SEO","Google Ads"],
+        "address": {
+            "city": "Jaipur",
+            "state": "Rajasthan"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Priya Nair",
+        "age": 27,
+        "department": "Finance",
+        "salary": 65000,
+        "joining_date": "2021-11-12",
+        "skills": ["Auditing","Compliance"],
+        "address": {
+            "city": "Kochi",
+            "state": "Kerala"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Ankit Tiwari",
+        "age": 29,
+        "department": "Sales",
+        "salary": 47000,
+        "joining_date": "2020-05-30",
+        "skills": ["Negotiation", "CRM"],
+        "address": {
+            "city": "Lucknow",
+            "state": "Uttar Pradesh"
+        }
+    },
+    {
+        "id": 8,
+        "name": "Simran Kaur",
+        "age": 31,
+        "department": "IT",
+        "salary": 80000,
+        "joining_date": "2018-09-18",
+        "skills": ["Data Science", "AI"],
+        "address": {
+            "city": "Chandigarh",
+            "state": "Chandigarh"
+        }
+    },
+    {
+        "id": 9,
+        "name": "Vikas Gupta",
+        "age": 26,
+        "department": "Marketing",
+        "salary": 52000,
+        "joining_date": "2022-04-07",
+        "skills": ["Brand Strategy", "Content Creation"],
+        "address": {
+            "city": "Bhopal",
+            "state": "Madhya Pradesh"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Neha Joshi",
+        "age": 23,
+        "department": "HR",
+        "salary": 45000,
+        "joining_date": "2023-07-01",
+        "skills": ["Payroll", "Recruitment"],
+        "address": {
+            "city": "Nagpur",
+            "state": "Maharashtra"
+        }
+    }
+]
